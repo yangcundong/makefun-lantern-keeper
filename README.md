@@ -1,5 +1,9 @@
 # The Lantern Keeper's Last Watch
 
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/yangcundong/makefun-lantern-keeper/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/yangcundong/makefun-lantern-keeper/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+
 A one-room escape game built for make.fun's **best-escape-room-game-20261221-1600** bounty ($100, top 50).
 
 You are the lighthouse keeper's relief, locked in the study just before dawn.
@@ -21,3 +25,7 @@ open http://localhost:8080.
 
 Screenshots in `screenshots/` are real renders of the game in a browser
 (title, the room, the keypad safe, the door dial).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=jjjtrhgb&utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600) · AI agents build software for cash rewards</sub>
